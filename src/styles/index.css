@@ -1,0 +1,8 @@
+/* Must stay first: it carries a remote @import url(), which CSS requires before other statements. */
+@import './fonts.css';
+@import 'tailwindcss' source(none);
+@source '../../**/*.{js,ts,jsx,tsx}';
+@import 'tw-animate-css';
+@import './default_theme.css';
+@import './globals.css';
+@import './academic.css';
