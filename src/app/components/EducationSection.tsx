@@ -8,11 +8,11 @@ const education = [
     degree: 'B.Sc. in Computer Science and Engineering',
     institution: 'Bangladesh University of Engineering and Technology (BUET)',
     location: 'Dhaka, Bangladesh',
-    result: 'CGPA 3.99 / 4.00',
+    result: 'CGPA 3.98 / 4.00',
     notes: [
-      'Currently in Level 3, Term I.',
+      'Currently in Level 3, Term II.',
       'University Merit Scholarship for the January 2025, January 2024, and July 2023 sessions.',
-      "Dean's List, January 2024 session.",
+      "Dean's List for both 1st and 2nd year.",
     ],
   },
   {
@@ -39,7 +39,8 @@ const education = [
 
 /**
  * Grouped by subject rather than by term: a reader scanning for background wants to know which
- * areas are covered, not which semester each course fell in. Level 3 Term I is in progress.
+ * areas are covered, not which semester each course fell in. Coursework covers completed terms
+ * through Level 3 Term I.
  */
 const coursework = [
   {

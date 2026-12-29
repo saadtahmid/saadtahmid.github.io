@@ -22,6 +22,42 @@ export const links = {
 
 export const publications = [
   {
+    type: 'Findings',
+    title:
+      'One Framework to Diagnose Them All: A Stratified Benchmark for Bengali LLM Hallucination',
+    authors: [
+      'Asif Shahriyar Sushmit',
+      'Shefayat E Shams Adib',
+      'Abdullah Al Jubaer Gem',
+      'Ahmed Shafin Ruhan',
+      'MD. Nazmuddoha Ansary',
+      'Biplab Kumar Sarkar',
+      'Syed Rifat Raiyan',
+      'Ajwad Abrar',
+      'Abdullah Bin Hasan',
+      'Adib Sakhawat',
+      'M. Sakeef Hossain',
+      'Ahmed Alfey Sani',
+      'Arefin Mizan',
+      'Sourab Chakma',
+      'Quazi Adibur Rahman Adib',
+      'Wassie Haque',
+      'Sanjay Kumar Sen',
+      'Saad Tahmid',
+      'Mohammad Mamun Or Rashid',
+    ],
+    venue: 'Findings of the Association for Computational Linguistics: EACL 2027',
+    year: '2027',
+    note: 'Accepted to EACL 2027 Findings · arXiv:2611.26336.',
+    abstract:
+      'Introduces Alikbachan, a Bengali hallucination-detection benchmark stratified across a human-validated cultural-distance band, six task types, and a five-family, 32-mode hallucination taxonomy. Spanning a 2,516-item harvested set and a 5,000-item gold-labelled set, the study evaluates zero-shot LLM judges alongside 222 competition teams and shows how phase-1 leaderboards fail to predict generalisation.',
+    resources: [
+      { label: 'arXiv', href: 'https://arxiv.org/abs/2611.26336' },
+      { label: 'PDF', href: 'https://arxiv.org/pdf/2611.26336' },
+      { label: 'Project page', href: 'https://alikbachan.github.io' },
+    ],
+  },
+  {
     type: 'Poster',
     title:
       'Benchmarking Classical Machine Learning vs. Deep Learning for IoT Intrusion Detection: A Cross-Dataset Study',

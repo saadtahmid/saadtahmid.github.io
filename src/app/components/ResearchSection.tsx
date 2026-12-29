@@ -42,10 +42,10 @@ const honours = [
       'Bangladesh University of Engineering and Technology. Awarded for the January 2025, January 2024, and July 2023 sessions.',
   },
   {
-    year: '2024',
+    year: '2024–25',
     title: "Dean's List",
     detail:
-      'Bangladesh University of Engineering and Technology, January 2024 session.',
+      'Bangladesh University of Engineering and Technology — awarded for both 1st and 2nd year.',
   },
   {
     year: '2020',
